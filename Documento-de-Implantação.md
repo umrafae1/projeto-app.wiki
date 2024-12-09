@@ -1,4 +1,4 @@
-_# Documentação de Implementação do Projeto CorpInfo
+# Documentação de Implementação do Projeto CorpInfo
 
 ## **Informações Gerais**
 
